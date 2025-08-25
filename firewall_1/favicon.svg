@@ -1,0 +1,13 @@
+<svg data-name="02_Product_Firewall L" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+    <path style="fill:transparent" d="M0 0h32v32H0z"/>
+    <rect data-name="사각형 144539" width="14" height="4" rx="1" transform="translate(1 16)" style="opacity:.45;isolation:isolate;fill:#364fc7"/>
+    <rect data-name="사각형 144541" width="14" height="4" rx="1" transform="translate(1 22)" style="opacity:.45;isolation:isolate;fill:#364fc7"/>
+    <rect data-name="사각형 144543" width="21" height="4" rx="1" transform="translate(1 28)" style="opacity:.45;isolation:isolate;fill:#364fc7"/>
+    <rect data-name="사각형 144540" width="14" height="4" rx="1" transform="translate(17 16)" style="opacity:.45;isolation:isolate;fill:#364fc7"/>
+    <rect data-name="사각형 144542" width="14" height="4" rx="1" transform="translate(17 22)" style="opacity:.45;isolation:isolate;fill:#364fc7"/>
+    <rect data-name="사각형 144544" width="7" height="4" rx="1" transform="translate(24 28)" style="opacity:.45;isolation:isolate;fill:#364fc7"/>
+    <g data-name="그룹 114875">
+        <path data-name="패스 207147" d="M522.757 553.959a5.592 5.592 0 0 1-.062-.483c-.18-2.17-.678-4.6-1.935-5.791a14.385 14.385 0 0 1 .011 1.648c-.06 1.109-.289 2.374-1.023 2.4a10.778 10.778 0 0 0-1.658-4.885 14.436 14.436 0 0 0-11.5-6.252c2.57 1.909 2.784 4.063 1.937 5.639a11.833 11.833 0 0 1-2.949 3.473 12.147 12.147 0 0 0-1.5 1.534 6.7 6.7 0 0 0-1.432 3.641q-.036.42-.036.85a10.4 10.4 0 0 0 7.816 10.17 9.689 9.689 0 0 0 2.336.289c.309 0 .615-.02.917-.048a9.713 9.713 0 0 0 1.419-.241 9.988 9.988 0 0 0 4.022-2.022 10.376 10.376 0 0 0 1.861-2.026 10.348 10.348 0 0 0 1.733-4.055 11.283 11.283 0 0 0 .2-2.067 10.766 10.766 0 0 0-.157-1.774z" style="fill:#364fc7" transform="translate(-497.109 -539.528)"/>
+    </g>
+    <path data-name="패스 207149" d="M516.81 558.82a6.9 6.9 0 0 0-.992-2.457 5.5 5.5 0 0 1 0-5.061c-.7 0-7.085 2.064-7.085 8.1a4.044 4.044 0 0 0 .605 2.105 3.994 3.994 0 0 0 7.47-2.689z" transform="translate(-497.109 -539.528)" style="fill:#6578d3"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg id="_02_Product_VertureServer_L" data-name="02_Product_VertureServer_L" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: #364fc7;
+      }
+
+      .cls-1 {
+        opacity: 0;
+      }
+
+      .cls-2 {
+        opacity: 0.45;
+      }
+
+      .cls-3 {
+        opacity: 0.75;
+      }
+    </style>
+  </defs>
+  <rect id="_Ignore" class="cls-1" width="32" height="32" transform="translate(0 0)"/>
+  <path id="빼기_137" data-name="빼기 137" class="cls-2" d="M29.333,20.925h0V15.333a2.67,2.67,0,0,0-2.667-2.666H5.333a2.669,2.669,0,0,0-2.666,2.666v4.977a7.3,7.3,0,0,1-.93-10.363A7.348,7.348,0,0,1,6.78,7.363,11.042,11.042,0,0,1,16.513.023C16.758.008,17,0,17.244,0a11.067,11.067,0,0,1,7.546,2.96,10.917,10.917,0,0,1,3.491,7.321,6.089,6.089,0,0,1,1.053,10.644Z" transform="translate(0 0)"/>
+  <path id="패스_206699" data-name="패스 206699" class="cls-3" d="M1.333,0H22.667A1.333,1.333,0,0,1,24,1.333V16.667A1.333,1.333,0,0,1,22.667,18H1.333A1.333,1.333,0,0,1,0,16.667V1.333A1.333,1.333,0,0,1,1.333,0Z" transform="translate(3.999 13.999)"/>
+  <g id="그룹_114179" data-name="그룹 114179" transform="translate(3.999 15.999)">
+    <rect id="사각형_143974" data-name="사각형 143974" class="cls-4" width="24" height="2" transform="translate(0 6)"/>
+    <path id="패스_206324" data-name="패스 206324" class="cls-4" d="M.5,0h7A.5.5,0,0,1,8,.5v1a.5.5,0,0,1-.5.5H.5A.5.5,0,0,1,0,1.5V.5A.5.5,0,0,1,.5,0Z" transform="translate(14 10)"/>
+    <path id="패스_206323" data-name="패스 206323" class="cls-4" d="M.5,0h7A.5.5,0,0,1,8,.5v1a.5.5,0,0,1-.5.5H.5A.5.5,0,0,1,0,1.5V.5A.5.5,0,0,1,.5,0Z" transform="translate(14)"/>
+  </g>
+</svg>

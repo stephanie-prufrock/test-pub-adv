@@ -1,0 +1,33 @@
+<svg id="_02_Product_Storage_VM__L" data-name="02_Product_Storage(VM)_L" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: #364fc7;
+      }
+
+      .cls-1 {
+        opacity: 0;
+      }
+
+      .cls-2 {
+        opacity: 0.45;
+      }
+
+      .cls-3 {
+        opacity: 0.65;
+      }
+    </style>
+  </defs>
+  <rect id="_Ignore" class="cls-1" width="32" height="32"/>
+  <g id="그룹_114022" data-name="그룹 114022" transform="translate(2 2)">
+    <rect id="사각형_143928" data-name="사각형 143928" class="cls-2" width="8" height="8" transform="translate(0 0)"/>
+    <rect id="사각형_143929" data-name="사각형 143929" class="cls-2" width="8" height="8" transform="translate(10 0)"/>
+    <rect id="사각형_143930" data-name="사각형 143930" class="cls-2" width="8" height="8" transform="translate(20 0)"/>
+    <rect id="사각형_143928-2" data-name="사각형 143928" class="cls-3" width="8" height="8" transform="translate(0 10)"/>
+    <rect id="사각형_143929-2" data-name="사각형 143929" class="cls-3" width="8" height="8" transform="translate(10 10)"/>
+    <rect id="사각형_143930-2" data-name="사각형 143930" class="cls-3" width="8" height="8" transform="translate(20 10)"/>
+    <rect id="사각형_143928-3" data-name="사각형 143928" class="cls-4" width="8" height="8" transform="translate(0 20)"/>
+    <rect id="사각형_143929-3" data-name="사각형 143929" class="cls-4" width="8" height="8" transform="translate(10 20)"/>
+    <rect id="사각형_143930-3" data-name="사각형 143930" class="cls-4" width="8" height="8" transform="translate(20 20)"/>
+  </g>
+</svg>
